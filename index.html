@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101b2c">
+    <meta name="description" content="PELT Security business operations and executive dashboard concept.">
+    <title>PELT Security | CEO Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/navigation.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell" id="appShell">
+      <aside class="sidebar" id="appSidebar" aria-label="Application sidebar">
+        <a class="brand-lockup" href="#ceo-dashboard" aria-label="PELT Security home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 44" focusable="false">
+              <path d="M20 2 36 8v12c0 10.2-6.5 17.4-16 22C10.5 37.4 4 30.2 4 20V8l16-6Z" fill="none" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M13 13h14M13 20h10M13 27h14" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3"/>
+              <path d="M23 13v14" fill="none" stroke="#e21d35" stroke-linecap="round" stroke-width="3"/>
+            </svg>
+          </span>
+          <span class="brand-copy">
+            <span class="brand-name">PELT <strong>SECURITY</strong></span>
+            <span class="brand-tagline">Securing Communities</span>
+          </span>
+        </a>
+
+        <div class="sidebar-section-label">WORKSPACE</div>
+        <nav class="primary-nav" aria-label="Main navigation">
+          <a class="nav-link" href="#ceo-dashboard" data-module="ceo-dashboard" title="CEO Dashboard">
+            <span class="nav-icon" aria-hidden="true">CE</span><span class="nav-label">CEO Dashboard</span>
+          </a>
+          <a class="nav-link" href="#guard-roster" data-module="guard-roster" title="Guard Roster">
+            <span class="nav-icon" aria-hidden="true">GR</span><span class="nav-label">Guard Roster</span>
+          </a>
+          <a class="nav-link" href="#incident-reports" data-module="incident-reports" title="Supervisor Incident Reports">
+            <span class="nav-icon" aria-hidden="true">IR</span><span class="nav-label">Incident Reports</span>
+          </a>
+          <a class="nav-link" href="#finance-dashboard" data-module="finance-dashboard" title="Finance Dashboard">
+            <span class="nav-icon" aria-hidden="true">FN</span><span class="nav-label">Finance</span>
+          </a>
+          <a class="nav-link" href="#operations-dashboard" data-module="operations-dashboard" title="Operations Dashboard">
+            <span class="nav-icon" aria-hidden="true">OP</span><span class="nav-label">Operations</span>
+          </a>
+          <a class="nav-link" href="#client-intake" data-module="client-intake" title="Client Intake Forms">
+            <span class="nav-icon" aria-hidden="true">IN</span><span class="nav-label">Client Intake</span>
+          </a> 
+          <a class="nav-link" href="#client-management" data-module="client-management" title="Client Management">
+            <span class="nav-icon" aria-hidden="true">CL</span><span class="nav-label">Client Management</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <div class="workspace-status">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="nav-label">Demo workspace</span>
+          </div>
+          <p class="sidebar-caption">Business Operations<br>&amp; Executive Dashboard</p>
+        </div>
+      </aside>
+
+      <button class="sidebar-scrim" id="sidebarScrim" type="button" aria-label="Close navigation" hidden></button>
+
+      <div class="workspace">
+        <header class="app-header">
+          <div class="header-leading">
+            <button class="icon-button navigation-toggle" id="navigationToggle" type="button" aria-label="Toggle navigation" aria-controls="appSidebar" aria-expanded="false">
+              <span class="hamburger" aria-hidden="true"><i></i><i></i><i></i></span>
+            </button>
+            <div class="page-heading">
+              <p class="header-kicker">PELT SECURITY <span aria-hidden="true">/</span> WORKSPACE</p>
+              <h1 id="pageTitle">CEO Dashboard</h1>
+              <p class="page-subtitle" id="pageSubtitle">A clear view of your security business.</p>
+            </div>
+          </div>
+          <div class="header-actions">
+            <div class="date-chip">
+              <span class="date-icon" aria-hidden="true">◷</span>
+              <span id="currentDate">Today</span>
+            </div>
+            <span class="header-divider" aria-hidden="true"></span>
+            <div class="user-menu" aria-label="Signed in as Newton Kinoti, CEO">
+              <span class="avatar" aria-hidden="true">NK</span>
+              <span class="user-copy"><strong>Newton Kinoti</strong><small>CEO</small></span>
+              <span class="user-chevron" aria-hidden="true">⌄</span>
+            </div>
+          </div>
+        </header>
+
+        <main class="main-content" id="mainContent">
+          <section class="welcome-section" id="moduleDirectory" aria-labelledby="welcomeTitle">
+            <div class="welcome-copy">
+              <p class="eyebrow"><span class="eyebrow-mark"></span> BUSINESS OPERATIONS &amp; EXECUTIVE DASHBOARD CONCEPT</p>
+              <h2 id="welcomeTitle">Your operations, <span>in one place.</span></h2>
+              <p class="welcome-description">A connected workspace for the people, clients, and day-to-day operations behind PELT Security.</p>
+            </div>
+            <div class="welcome-note">
+              <span class="note-mark" aria-hidden="true">P</span>
+              <span><strong>Foundation preview</strong><small>Module dashboards are ready for their next build phase.</small></span>
+            </div>
+          </section>
+
+          <section class="summary-grid" aria-label="Workspace foundation">
+            <article class="summary-card card">
+              <div class="summary-icon summary-icon-red" aria-hidden="true">07</div>
+              <div><p class="summary-label">Connected modules</p><p class="summary-value">Seven workspaces</p><p class="summary-detail">One consistent application shell</p></div>
+            </article>
+            <article class="summary-card card">
+              <div class="summary-icon summary-icon-navy" aria-hidden="true">↔</div>
+              <div><p class="summary-label">Responsive by design</p><p class="summary-value">Desktop to mobile</p><p class="summary-detail">Tailored navigation at every size</p></div>
+            </article>
+            <article class="summary-card card">
+              <div class="summary-icon summary-icon-light" aria-hidden="true">◎</div>
+              <div><p class="summary-label">Demo architecture</p><p class="summary-value">Browser-first</p><p class="summary-detail">Ready for local data workflows</p></div>
+            </article>
+          </section>
+
+          <section class="card module-card" aria-labelledby="modulesTitle">
+            <div class="section-heading">
+              <div>
+                <p class="section-eyebrow">YOUR WORKSPACE</p>
+                <h2 id="modulesTitle">Application modules</h2>
+                <p class="section-description">Choose a workspace to open its foundation view.</p>
+              </div>
+              <span class="module-count"><span class="status-dot" aria-hidden="true"></span> 7 modules</span>
+            </div>
+
+            <form class="module-search" role="search" autocomplete="off">
+              <label class="sr-only" for="moduleSearch">Search application modules</label>
+              <span class="search-icon" aria-hidden="true"></span>
+              <input class="form-control search-control" id="moduleSearch" type="search" placeholder="Find a module" aria-controls="moduleTable">
+              <span class="search-hint">Search by name</span>
+            </form>
+
+            <div class="table-scroll" role="region" aria-label="Application modules" tabindex="0">
+              <table class="data-table" id="moduleTable">
+                <thead>
+                  <tr><th scope="col">Module</th><th scope="col">Workspace</th><th scope="col">Stage</th><th scope="col" class="table-action-heading">Action</th></tr>
+                </thead>
+                <tbody>
+                  <tr data-searchable="ceo dashboard executive overview">
+                    <td><span class="table-module-icon">CE</span><span class="table-module-name">CEO Dashboard</span></td>
+                    <td class="table-muted">Executive overview</td>
+                    <td><span class="stage-pill"><span class="status-dot"></span> Foundation ready</span></td>
+                    <td class="table-action"><a class="button button-quiet button-small" href="#ceo-dashboard" data-module="ceo-dashboard">Open <span aria-hidden="true">→</span></a></td>
+                  </tr>
+                  <tr data-searchable="guard roster staff personnel">
+                    <td><span class="table-module-icon">GR</span><span class="table-module-name">Guard Roster</span></td>
+                    <td class="table-muted">People &amp; scheduling</td>
+                    <td><span class="stage-pill"><span class="status-dot"></span> Foundation ready</span></td>
+                    <td class="table-action"><a class="button button-quiet button-small" href="#guard-roster" data-module="guard-roster">Open <span aria-hidden="true">→</span></a></td>
+                  </tr>
+                  <tr data-searchable="supervisor incident reports">
+                    <td><span class="table-module-icon">IR</span><span class="table-module-name">Incident Reports</span></td>
+                    <td class="table-muted">Supervisor reporting</td>
+                    <td><span class="stage-pill"><span class="status-dot"></span> Foundation ready</span></td>
+                    <td class="table-action"><a class="button button-quiet button-small" href="#incident-reports" data-module="incident-reports">Open <span aria-hidden="true">→</span></a></td>
+                  </tr>
+                  <tr data-searchable="finance dashboard invoices payroll">
+                    <td><span class="table-module-icon">FN</span><span class="table-module-name">Finance Dashboard</span></td>
+                    <td class="table-muted">Finance &amp; reporting</td>
+                    <td><span class="stage-pill"><span class="status-dot"></span> Foundation ready</span></td>
+                    <td class="table-action"><a class="button button-quiet button-small" href="#finance-dashboard" data-module="finance-dashboard">Open <span aria-hidden="true">→</span></a></td>
+                  </tr>
+                  <tr data-searchable="operations dashboard dispatch sites">
+                    <td><span class="table-module-icon">OP</span><span class="table-module-name">Operations Dashboard</span></td>
+                    <td class="table-muted">Operations &amp; dispatch</td>
+                    <td><span class="stage-pill"><span class="status-dot"></span> Foundation ready</span></td>
+                    <td class="table-action"><a class="button button-quiet button-small" href="#operations-dashboard" data-module="operations-dashboard">Open <span aria-hidden="true">→</span></a></td>
+                  </tr>
+                  <tr data-searchable="client intake forms onboarding">
+                    <td><span class="table-module-icon">IN</span><span class="table-module-name">Client Intake Forms</span></td>
+                    <td class="table-muted">Client onboarding</td>
+                    <td><span class="stage-pill"><span class="status-dot"></span> Foundation ready</span></td>
+                    <td class="table-action"><a class="button button-quiet button-small" href="#client-intake" data-module="client-intake">Open <span aria-hidden="true">→</span></a></td>
+                  </tr>
+                  <tr data-searchable="client management contracts">
+                    <td><span class="table-module-icon">CL</span><span class="table-module-name">Client Management</span></td>
+                    <td class="table-muted">Clients &amp; contracts</td>
+                    <td><span class="stage-pill"><span class="status-dot"></span> Foundation ready</span></td>
+                    <td class="table-action"><a class="button button-quiet button-small" href="#client-management" data-module="client-management">Open <span aria-hidden="true">→</span></a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="table-feedback" id="searchFeedback" aria-live="polite">Showing all 7 modules</p>
+          </section>
+
+          <section class="module-placeholder card" id="modulePlaceholder" aria-labelledby="placeholderTitle" hidden>
+            <div class="placeholder-icon" aria-hidden="true">P</div>
+            <p class="section-eyebrow">FOUNDATION VIEW</p>
+            <h2 id="placeholderTitle">Workspace ready for its next phase</h2>
+            <p id="placeholderDescription">The shared navigation, layout, and responsive components are in place. Module-specific screens can be added here without changing the application shell.</p>
+            <a class="button button-primary" href="#ceo-dashboard">Back to workspace overview</a>
+          </section>
+
+          <footer class="app-footer">
+            <span>PELT SECURITY <span aria-hidden="true">·</span> BUSINESS OPERATIONS</span>
+            <span>Concept workspace <span class="footer-divider" aria-hidden="true">/</span> Foundation build</span>
+          </footer>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>
