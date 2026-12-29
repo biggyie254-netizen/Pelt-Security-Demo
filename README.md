@@ -1,6 +1,6 @@
-# PELT Security workspace foundation
+# PELT Security – Security Operations Management Dashboard
 
-Open `index.html` in a modern browser to preview the responsive application shell. The seven workspaces are navigable, while their module-specific dashboards remain intentionally unbuilt.
+A responsive web application demonstration designed to showcase how security companies can manage their daily operations, workforce, clients, incidents and financial activities through a centralized digital platform.
 
 ## Project files
 
@@ -19,7 +19,7 @@ This foundation uses no backend or external dependencies. Browser storage can be
 **Disclaimer:** This dashboard is a **prototype** built to illustrate how a security firm could manage clients, guards, and payments. All data shown here is **synthetic/test data** for demonstration only. It is not connected to any real client or internal system.
 
 ## Overview
-An interactive web dashboard that centralizes scheduling, payments, and reporting for a security services firm.” Core Purpose: “Designed to replace manual notebook record-keeping by automating guard assignment, client billing, and payroll tracking in a single interface.”
+An interactive web dashboard that centralizes scheduling, payments, and reporting for a security services firm.” Describe the core purpose: e.g. “Designed to replace manual notebook record-keeping by automating guard assignment, client billing, and payroll tracking in a single interface.”
 
 ## Features
 - **Client Management:** Shows active clients, monthly invoices, and payment status.  
@@ -32,8 +32,7 @@ An interactive web dashboard that centralizes scheduling, payments, and reportin
 
 ## Demo Access
 This prototype is not publicly hosted. To run locally:
-1. Clone this repository: `git clone https://github.com/biggyie254-netizen/Pelt-Security-Demo.git
-`  
+1. Clone this repository: `git clone https://github.com/[YOUR-USERNAME]/security-ops-dashboard.git`  
 2. Install dependencies: (e.g.) `npm install` or `pip install -r requirements.txt`  
 3. Configure environment: Copy `.env.example` to `.env` and fill any required keys (none are included by default).  
 4. Start the server/app: e.g. `npm start` or `python app.py`.  
