@@ -2,64 +2,110 @@
 
 A responsive web application demonstration designed to showcase how security companies can manage their daily operations, workforce, clients, incidents and financial activities through a centralized digital platform.
 
-## Project files
+## Project Overview
 
-- `index.html` — shared application layout, workspace navigation, module directory, and semantic component markup.
-- `css/stXyle.css` — brand tokens, typography, spacing, and shared layout styles.
-- `css/components.css` — reusable cards, buttons, form controls, and status badges.
-- `css/responsive.css` — desktop sidebar behavior, tablet sizing, and mobile drawer/layout rules.
-- `js/navigation.js` — hash-based module navigation, active states, and responsive sidebar controls.
-- `js/app.js` — module-directory search and localized header date.
-- `assets/images/` — supplied desktop design references.
+PELT Security is a conceptual security operations management platform developed to demonstrate a modern approach to managing security service operations.
 
-This foundation uses no backend or external dependencies. Browser storage can be introduced with the module data flows in a later build phase.
-# Pelt Security Operations systems Dashboard (Prototype)
+The interface brings together essential business functions into one centralized dashboard, helping demonstrate how technology can improve operational visibility, administrative efficiency and service coordination.
 
-**Status:** Concept Demo (Prototype) – *Not a live system*  
-**Disclaimer:** This dashboard is a **prototype** built to illustrate how a security firm could manage clients, guards, and payments. All data shown here is **synthetic/test data** for demonstration only. It is not connected to any real client or internal system.
+This project showcases responsive frontend development, dashboard design, user interface organization and practical business software concepts.
 
-## Overview
-An interactive web dashboard that centralizes scheduling, payments, and reporting for a security services firm.” Describe the core purpose: e.g. “Designed to replace manual notebook record-keeping by automating guard assignment, client billing, and payroll tracking in a single interface.”
+## Business Problem
 
-## Features
-- **Client Management:** Shows active clients, monthly invoices, and payment status.  
-- **Guard Scheduling:** Displays duty rosters and allows supervisors to assign guards to client sites.  
-- **Payments & Payroll:** Tracks which clients have paid and which guards have been paid. Supports invoice generation.  
-- **Real-time Dashboard:** Live charts summarize key metrics (e.g. “Clients Overdue: 2, Guards Pending Pay: 3”).  
-- **User Roles:** Example roles include *Supervisor* and *Administrator*, each with different views (screenshots below).  
+Security companies often coordinate multiple operational activities, including:
 
-> **Note:** The above features are **demonstrated** with placeholder data. No personal or confidential information is used.
+- Security personnel scheduling and deployment.
+- Client and contract management.
+- Incident reporting and monitoring.
+- Financial administration.
+- Operational oversight.
+- New client and service intake.
 
-## Demo Access
-This prototype is not publicly hosted. To run locally:
-1. Clone this repository: `git clone https://github.com/[YOUR-USERNAME]/security-ops-dashboard.git`  
-2. Install dependencies: (e.g.) `npm install` or `pip install -r requirements.txt`  
-3. Configure environment: Copy `.env.example` to `.env` and fill any required keys (none are included by default).  
-4. Start the server/app: e.g. `npm start` or `python app.py`.  
-5. Open `http://localhost:3000` in your browser to view the dashboard.
+Managing these activities across disconnected systems can make it difficult to maintain visibility and coordinate daily operations.
 
-_Logins:_ This demo uses **no real authentication**. (If implemented, you might use admin/demo credentials here.)
+PELT Security demonstrates how these workflows could be brought together within one organized management interface.
 
-## Tech Stack
-- **Frontend:** [TO EDIT – e.g. React, Vue, or Angular]  
-- **Backend:** [TO EDIT – e.g. Node.js/Express, Python/Flask, etc.] (if any)  
-- **Database:** [TO EDIT – e.g. MongoDB, PostgreSQL, or mock JSON files]  
-- **Charts/Widgets:** [TO EDIT – e.g. Chart.js, D3, or custom components]  
-- **Hosting:** None (local prototype; no live deployment)  
+## Application Modules
 
-Replace the above with your actual tools. This is just a sample list.
+The demonstration includes seven major modules:
 
-## Screenshots
+### 1. CEO Dashboard
+A centralized executive overview designed to provide visibility into business performance, operational activity and key management indicators.
 
-*(Click images to enlarge.)* These screenshots use dummy data (e.g. “Client XYZ Corp”) for illustration.
+### 2. Guard Roster
+A workforce management interface for organizing guard assignments, shift schedules and deployment information.
 
-![Dashboard overview – scheduling and payments](/public/screenshot-dashboard.png)  
-*Figure: Main dashboard showing clients, guards, and payment statuses.*
+### 3. Supervisor Incident Reports
+An incident reporting interface designed to help supervisors document, review and monitor reported security incidents.
 
-![Guard assignment screen](/public/screenshot-assignment.png)  
-*Figure: Assign guards to client shifts with drag-and-drop (demo view).*
+### 4. Finance
+A financial management interface demonstrating how financial information, invoices and payment-related activities can be organized.
 
-*(Include actual screenshot files in `public/` folder and reference them here.)*
+### 5. Operations Dashboard
+An operational overview designed to help management monitor daily activities and coordinate security service delivery.
+
+### 6. Intake Forms
+Structured forms designed to demonstrate how new client information and service requests can be collected and organized.
+
+### 7. Client Management
+A client management interface for organizing customer records, contract information, assigned personnel and service-related details.
+
+## Technology Stack
+
+- HTML5 – Application structure and content.
+- CSS3 – Styling and responsive layouts.
+- JavaScript – Frontend interactions and interface behavior.
+- Git – Version control.
+- GitHub – Source code hosting and project collaboration.
+
+## Project Structure
+
+```text
+Pelt-Security-Demo/
+│
+├── index.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+└── README.md
+```
+
+*The structure above represents the main project files; additional files may be added as development progresses.*
+
+## Running the Project Locally
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/biggyie254-netizen/Pelt-Security-Demo.git
+```
+
+2. Open the project folder in Visual Studio Code.
+
+3. Open `index.html` in your browser, or use the VS Code Live Server extension if installed.
+
+## Project Status
+
+**Current stage:** Frontend demonstration / UI development.
+
+The project is being developed as a demonstration of security management workflows and responsive dashboard interfaces.
+
+The current demonstration should not be confused with a fully deployed production management system. Backend services, database integrations, authentication and live operational data integrations are separate implementation requirements.
+
+## Developer
+
+Developed as part of a practical software engineering portfolio showcasing business-oriented web development and digital workflow solutions.
+
+**GitHub Repository:**  
+https://github.com/biggyie254-netizen/Pelt-Security-Demo
+
+---
+
+*PELT Security is a demonstration project. Any sample business information or operational data displayed is illustrative and does not represent actual client records.*
 
 ## Project Roadmap (Future Work)
 - [ ] Add real user authentication and roles.  
@@ -78,4 +124,4 @@ LinkedIn/Website: (www.linkedin.com/in/newton-kinoti-b05078394)
 
 ## License
 “All rights reserved”. This demo system is the sole property of the developer. Any production,usage of part or parts of any intellectual assets associated with this demo will be considered as Copyright   
-This project is released under no LICENSE at the moment.  
+This project is released under the MIT License. See [LICENSE](LICENSE) for details.  
