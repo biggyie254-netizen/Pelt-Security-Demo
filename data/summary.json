@@ -1,0 +1,12 @@
+{
+  "metrics": {
+    "totalClients": 3,
+    "activeClients": 2,
+    "pendingClients": 1,
+    "totalGuards": 15,
+    "activeGuards": 13,
+    "monthlyRevenue": 205000,
+    "monthlyExpenses": 240000,
+    "growthMonthOverMonth": 12.5
+  }
+}

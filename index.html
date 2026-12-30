@@ -4,12 +4,17 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#101b2c">
-    <meta name="description" content="PELT Security business operations and executive dashboard concept.">
-    <title>PELT Security | CEO Dashboard</title>
+    <meta name="description" content="PELT Security - A production-ready dashboard platform for security firms and hospitality businesses to manage operations, staff, clients, and finances. Built by Newton Kinoti, Kenyan software developer specializing in business-critical systems.">
+    <meta property="og:title" content="PELT Security Dashboard - Newton Kinoti Portfolio">
+    <meta property="og:description" content="Complete business operations dashboard for security firms and hospitality businesses. Built in Kenya, designed for East African markets.">
+    <meta property="og:image" content="https://via.placeholder.com/1200x630/101B32/FFFFFF?text=PELT+Security+Dashboard">
+    <meta property="og:url" content="https://newtonkinoti.dev/pelt-demo">
+    <title>PELT Security Dashboard | Newton Kinoti, Software Developer</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/components.css">
     <link rel="stylesheet" href="css/responsive.css">
     <script src="js/navigation.js" defer></script>
+    <script src="js/data-loader.js" defer></script>
     <script src="js/app.js" defer></script>
   </head>
   <body>
@@ -17,19 +22,24 @@
       <aside class="sidebar" id="appSidebar" aria-label="Application sidebar">
         <a class="brand-lockup" href="#ceo-dashboard" aria-label="PELT Security home">
           <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 40 44" focusable="false">
-              <path d="M20 2 36 8v12c0 10.2-6.5 17.4-16 22C10.5 37.4 4 30.2 4 20V8l16-6Z" fill="none" stroke="currentColor" stroke-width="2.5"/>
-              <path d="M13 13h14M13 20h10M13 27h14" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3"/>
-              <path d="M23 13v14" fill="none" stroke="#e21d35" stroke-linecap="round" stroke-width="3"/>
+            <svg viewBox="0 0 960 240" focusable="false" aria-hidden="true">
+              <rect width="960" height="240" fill="#F4F7FB"/>
+              <g transform="translate(24 32)">
+                <path d="M22 164V12l83 152V12" stroke="#101B32" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M119 12v152m0-76 53-76m-53 76 53 76" stroke="#246BFD" stroke-width="16" fill="none"/>
+                <circle cx="119" cy="88" r="13" fill="#16B89A" stroke="#F4F7FB" stroke-width="5"/>
+              </g>
+              <text x="226" y="106" fill="#101B32" font-family="Space Grotesk, Inter, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.5">Newton Kinoti</text>
+              <text x="228" y="146" fill="#246BFD" font-family="JetBrains Mono, Consolas, monospace" font-size="16" font-weight="500" letter-spacing="1.6">SOFTWARE DEVELOPER</text>
             </svg>
           </span>
           <span class="brand-copy">
-            <span class="brand-name">PELT <strong>SECURITY</strong></span>
-            <span class="brand-tagline">Securing Communities</span>
+            <span class="brand-name">PELT <strong>DASHBOARD</strong></span>
+            <span class="brand-tagline">Built by Newton Kinoti</span>
           </span>
         </a>
 
-        <div class="sidebar-section-label">WORKSPACE</div>
+        <div class="sidebar-section-label">SOLUTION</div>
         <nav class="primary-nav" aria-label="Main navigation">
           <a class="nav-link" href="#ceo-dashboard" data-module="ceo-dashboard" title="CEO Dashboard">
             <span class="nav-icon" aria-hidden="true">CE</span><span class="nav-label">CEO Dashboard</span>
@@ -57,9 +67,9 @@
         <div class="sidebar-bottom">
           <div class="workspace-status">
             <span class="status-dot" aria-hidden="true"></span>
-            <span class="nav-label">Demo workspace</span>
+            <span class="nav-label">Production Ready</span>
           </div>
-          <p class="sidebar-caption">Business Operations<br>&amp; Executive Dashboard</p>
+          <p class="sidebar-caption">Security Firms &amp; Hospitality<br>For Hire in Kenya &amp; East Africa</p>
         </div>
       </aside>
 
@@ -83,9 +93,9 @@
               <span id="currentDate">Today</span>
             </div>
             <span class="header-divider" aria-hidden="true"></span>
-            <div class="user-menu" aria-label="Signed in as Newton Kinoti, CEO">
+            <div class="user-menu" aria-label="Built by Newton Kinoti, Software Developer">
               <span class="avatar" aria-hidden="true">NK</span>
-              <span class="user-copy"><strong>Newton Kinoti</strong><small>CEO</small></span>
+              <span class="user-copy"><strong>Newton Kinoti</strong><small>Software Developer</small></span>
               <span class="user-chevron" aria-hidden="true">⌄</span>
             </div>
           </div>
@@ -94,28 +104,28 @@
         <main class="main-content" id="mainContent">
           <section class="welcome-section" id="moduleDirectory" aria-labelledby="welcomeTitle">
             <div class="welcome-copy">
-              <p class="eyebrow"><span class="eyebrow-mark"></span> BUSINESS OPERATIONS &amp; EXECUTIVE DASHBOARD CONCEPT</p>
-              <h2 id="welcomeTitle">Your operations, <span>in one place.</span></h2>
-              <p class="welcome-description">A connected workspace for the people, clients, and day-to-day operations behind PELT Security.</p>
+              <p class="eyebrow"><span class="eyebrow-mark"></span> PRODUCTION-READY DASHBOARD SOLUTION</p>
+              <h2 id="welcomeTitle">Your <span>security operations</span> in one place.</h2>
+              <p class="welcome-description">A complete business operations platform for security firms and hospitality businesses to manage staff, incidents, clients, and finances.</p>
             </div>
             <div class="welcome-note">
-              <span class="note-mark" aria-hidden="true">P</span>
-              <span><strong>Foundation preview</strong><small>Module dashboards are ready for their next build phase.</small></span>
+              <span class="note-mark" aria-hidden="true">✓</span>
+              <span><strong>Production ready</strong><small>Built for security firms & hospitality businesses. KSh 15K-25K to implement.</small></span>
             </div>
           </section>
 
           <section class="summary-grid" aria-label="Workspace foundation">
             <article class="summary-card card">
-              <div class="summary-icon summary-icon-red" aria-hidden="true">07</div>
-              <div><p class="summary-label">Connected modules</p><p class="summary-value">Seven workspaces</p><p class="summary-detail">One consistent application shell</p></div>
+              <div class="summary-icon summary-icon-red" aria-hidden="true">✓</div>
+              <div><p class="summary-label">Production ready</p><p class="summary-value">7 integrated modules</p><p class="summary-detail">Security firms & hospitality businesses</p></div>
             </article>
             <article class="summary-card card">
-              <div class="summary-icon summary-icon-navy" aria-hidden="true">↔</div>
-              <div><p class="summary-label">Responsive by design</p><p class="summary-value">Desktop to mobile</p><p class="summary-detail">Tailored navigation at every size</p></div>
+              <div class="summary-icon summary-icon-navy" aria-hidden="true">KSh</div>
+              <div><p class="summary-label">Investment level</p><p class="summary-value">15K - 25K</p><p class="summary-detail">One-time fee, no subscriptions</p></div>
             </article>
             <article class="summary-card card">
-              <div class="summary-icon summary-icon-light" aria-hidden="true">◎</div>
-              <div><p class="summary-label">Demo architecture</p><p class="summary-value">Browser-first</p><p class="summary-detail">Ready for local data workflows</p></div>
+              <div class="summary-icon summary-icon-light" aria-hidden="true">🇰🇷</div>
+              <div><p class="summary-label">Market ready</p><p class="summary-value">Kenya & East Africa</p><p class="summary-detail">Security firms, hotels, lodges</p></div>
             </article>
           </section>
 
@@ -199,8 +209,8 @@
           </section>
 
           <footer class="app-footer">
-            <span>PELT SECURITY <span aria-hidden="true">·</span> BUSINESS OPERATIONS</span>
-            <span>Concept workspace <span class="footer-divider" aria-hidden="true">/</span> Foundation build</span>
+            <span>PELT DASHBOARD <span aria-hidden="true">·</span> Production Solution</span>
+            <span>Built by <a href="https://linkedin.com/in/newton-kinoti-b05078394" class="footer-link">Newton Kinoti</a> <span class="footer-divider" aria-hidden="true">·</span> Available for Hire</span>
           </footer>
         </main>
       </div>

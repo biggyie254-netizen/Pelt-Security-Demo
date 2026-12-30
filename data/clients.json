@@ -1,0 +1,28 @@
+{
+  "clients": [
+    {
+      "id": "C001",
+      "name": "Fairview Hotel",
+      "type": "Hospitality",
+      "status": "Active",
+      "startDate": "2024-01-15",
+      "monthlyFee": 125000
+    },
+    {
+      "id": "C002",
+      "name": "Nakuru Mall Security",
+      "type": "Commercial",
+      "status": "Active",
+      "startDate": "2023-09-01",
+      "monthlyFee": 85000
+    },
+    {
+      "id": "C003",
+      "name": "Lake Victoria Resort",
+      "type": "Hospitality",
+      "status": "Pending",
+      "startDate": null,
+      "monthlyFee": 95000
+    }
+  ]
+}

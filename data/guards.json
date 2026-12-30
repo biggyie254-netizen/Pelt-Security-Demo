@@ -1,0 +1,28 @@
+{
+  "guards": [
+    {
+      "id": "G001",
+      "name": "John Mwangi",
+      "role": "Security Guard",
+      "status": "Active",
+      "shift": "Day",
+      "salaryPerMonth": 45000
+    },
+    {
+      "id": "G002",
+      "name": "Sarah Wanjiku",
+      "role": "Supervisor",
+      "status": "Active",
+      "shift": "Evening",
+      "salaryPerMonth": 65000
+    },
+    {
+      "id": "G003",
+      "name": "David Otieno",
+      "role": "Security Guard",
+      "status": "On Leave",
+      "shift": "Night",
+      "salaryPerMonth": 42000
+    }
+  ]
+}

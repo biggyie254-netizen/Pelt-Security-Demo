@@ -1,0 +1,44 @@
+{
+  "invoices": [
+    {
+      "id": "INV-2024-001",
+      "clientId": "C001",
+      "amount": 125000,
+      "date": "2024-01-01",
+      "dueDate": "2024-01-15",
+      "status": "Paid"
+    },
+    {
+      "id": "INV-2024-002",
+      "clientId": "C002",
+      "amount": 85000,
+      "date": "2024-01-01",
+      "dueDate": "2024-01-15",
+      "status": "Pending"
+    },
+    {
+      "id": "INV-2024-003",
+      "clientId": "C003",
+      "amount": 95000,
+      "date": "2024-01-05",
+      "dueDate": "2024-01-20",
+      "status": "Draft"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "EXP-001",
+      "category": "Salary",
+      "amount": 215000,
+      "date": "2024-01-01",
+      "description": "Monthly staff salaries"
+    },
+    {
+      "id": "EXP-002",
+      "category": "Transport",
+      "amount": 25000,
+      "date": "2024-01-05",
+      "description": "Fuel and vehicle expenses"
+    }
+  ]
+}
