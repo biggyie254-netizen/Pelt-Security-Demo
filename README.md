@@ -119,7 +119,7 @@ PELT Dashboard is a **production-ready platform** built to solve real operationa
 
 **Connect:**git status
 - [LinkedIn Profile](https://linkedin.com/in/newton-kinoti-b05078394)
-- Email: hello@newtonkinoti.dev
+- Email: newtonsoftwareservices@gmail.com
 - WhatsApp: +254 745 511 163
 
 ---
